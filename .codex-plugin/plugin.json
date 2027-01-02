@@ -1,5 +1,13 @@
 {
   "name": "pitaya",
-  "version": "0.3.0",
-  "description": "Teaches Codex to reach Pitaya notes and memories with the pitaya command."
+  "version": "0.4.0",
+  "description": "Skills for Pitaya: notes and memories, Markdown, databases, canvases, themes, and templates.",
+  "author": {
+    "name": "Pitaya",
+    "url": "https://pitaya.software"
+  },
+  "homepage": "https://pitaya.software",
+  "repository": "https://github.com/pitaya-md/agents",
+  "license": "MIT",
+  "skills": "./skills/"
 }

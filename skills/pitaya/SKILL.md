@@ -9,10 +9,10 @@ What the user already settled: run `pitaya recall` with no query for the briefin
 
 - `pitaya recall "words"`: search. Add synonyms, in the languages the user writes in.
 - `pitaya read "path"`: the note, when a passage is not enough. Add `--heading "heading"` only when one section is enough. A short note is read whole.
-- `pitaya remember --kind … --title … --text …`: store what later sessions need. When it lists similar memories, say which ones it replaces, differs from or disagrees with. Use `--text-file` when the text has an apostrophe or several lines.
+- `pitaya remember --kind … --title … --text …`: store what later sessions need. The kind is `decision`, `preference`, `fact` or `procedure`. When it lists similar memories, say which ones it replaces, differs from or disagrees with. Use `--text-file` when the text has an apostrophe or several lines.
 - `pitaya revise`, `pitaya retire`, `pitaya suggest`, `pitaya suggest-note`: change a memory, or propose a change to a note.
 
-Every memory command needs `--agent` and the id Connect gave this agent. `--vault` is the vault folder. `--run` keeps the writes of one conversation together.
+Every memory command needs `--agent` and the id Connect gave this agent. When Connect wrote a `pitaya` skill of its own on this computer, take the id, the vault and the path of the command from it. `--vault` is the vault folder. `--run` keeps the writes of one conversation together.
 
 When `PITAYA_AGENT` is set, this machine has no vault folder. The command reads the line and reaches the vault on the server. Every command uses `--agent cloud`, and does not pass `--vault`. Do not use `suggest` or `suggest-note`.
 
