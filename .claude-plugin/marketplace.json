@@ -1,0 +1,15 @@
+{
+  "name": "pitaya",
+  "owner": {
+    "name": "Pitaya",
+    "url": "https://pitaya.software"
+  },
+  "description": "Skills for Pitaya: notes and memories, Markdown, databases, canvases, themes, and templates.",
+  "plugins": [
+    {
+      "name": "pitaya",
+      "source": "./",
+      "description": "Skills for Pitaya: notes and memories, Markdown, databases, canvases, themes, and templates."
+    }
+  ]
+}
