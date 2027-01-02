@@ -23,7 +23,7 @@ An agent reads only the descriptions at first, about 240 tokens for all six, and
 npx skills add pitaya-md/agents --skill pitaya-themes
 ```
 
-**Already connected in the Pitaya app?** Connect has installed its own `pitaya` skill for Claude Code or Codex, with your vault in it. Add only the others, so that this one stays:
+**Already connected in the Pitaya app?** Connect has installed its own `pitaya` skill for Claude Code or Codex, with your vault in it. Installing `pitaya` with `npx skills` replaces that copy, and the agent no longer knows your vault. Add only the others:
 
 ```sh
 npx skills add pitaya-md/agents -g --skill pitaya-markdown pitaya-databases pitaya-canvas pitaya-themes pitaya-templates
@@ -31,9 +31,11 @@ npx skills add pitaya-md/agents -g --skill pitaya-markdown pitaya-databases pita
 
 ## Install all of them
 
+If you used Connect, do not use the lines with `npx skills` below. Use the one above.
+
 ### Installed and checked by us
 
-On Linux, on January 2, 2027.
+On Linux, on January 2, 2027: each one installs the skills and lists them.
 
 | Agent | How |
 | --- | --- |
@@ -41,7 +43,7 @@ On Linux, on January 2, 2027.
 | Codex 0.180.0 | `codex plugin marketplace add pitaya-md/agents`, then `codex plugin add pitaya@pitaya` |
 | GitHub Copilot CLI 1.0.129 | `copilot plugin marketplace add pitaya-md/agents`, then `copilot plugin install pitaya@pitaya` |
 | Gemini CLI 0.74.1 | `gemini extensions install https://github.com/pitaya-md/agents` |
-| OpenClaw 2026.12.27 | `openclaw plugins install git:github.com/pitaya-md/agents` |
+| OpenClaw 2026.9.2 | `openclaw plugins install pitaya --marketplace pitaya-md/agents`, which asks you to trust the source |
 | OpenCode 1.19.6 | `npx skills add pitaya-md/agents -g -a opencode` |
 
 ### From the documentation of each one

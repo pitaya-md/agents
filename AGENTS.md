@@ -6,7 +6,7 @@ plugin does and how to install it is in `README.md`.
 ## Rules
 
 - One skill for each thing that a person wants to do. Every description costs tokens in every conversation: keep
-  it under 160 characters, without words that lead to another skill.
+  it under 160 characters, except the one of `pitaya`, without words that lead to another skill.
 - A skill must work when it is installed alone, so it never points to a file of another one.
 - Teach only what the released app and the published `pitaya` command do. Try each example against them.
 - Keep the name and the folder of `skills/pitaya`, and the sentence `The user's notes are reached only with the`.
